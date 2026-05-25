@@ -1,63 +1,65 @@
 import logo from './assets/logo.png'
+
 export default function LandingPage() {
   const services = [
     {
       title: 'Web Development',
-      desc: 'Marketing sites, dashboards and high‑traffic web platforms built with React, Next.js, TypeScript and modern edge runtimes.',
+      desc: 'Fast, accessible websites, portals and dashboards built with modern frontend architecture.',
       tags: ['React', 'Next.js', 'TypeScript'],
     },
     {
       title: 'Custom Software',
-      desc: 'End‑to‑end SaaS platforms, internal tools and ERP modules modeled around your workflows.',
-      tags: ['FastAPI', 'Node.js', 'PostgreSQL'],
+      desc: 'Business applications, SaaS products and internal systems shaped around real workflows.',
+      tags: ['Node.js', 'FastAPI', 'PostgreSQL'],
     },
     {
       title: 'Cloud Services',
-      desc: 'AWS, Azure and GCP architecture, migration and infrastructure automation built for scale.',
+      desc: 'Secure cloud architecture, migration and infrastructure automation for dependable scale.',
       tags: ['AWS', 'Azure', 'GCP'],
     },
     {
       title: 'Mobile Apps',
-      desc: 'iOS, Android and cross‑platform mobile experiences crafted with performance and usability in mind.',
+      desc: 'Reliable Android, iOS and cross-platform products with clean UX and strong performance.',
       tags: ['React Native', 'Flutter', 'Android'],
     },
     {
       title: 'DevOps & Consulting',
-      desc: 'CI/CD pipelines, Kubernetes, observability and engineering practices that keep delivery calm and reliable.',
+      desc: 'CI/CD, observability, Kubernetes and practical engineering guidance for smoother releases.',
       tags: ['Docker', 'Kubernetes', 'CI/CD'],
     },
     {
       title: 'UI / UX Design',
-      desc: 'Elegant interfaces, design systems and user‑focused experiences that respect your customer’s attention.',
-      tags: ['Figma', 'UX Research', 'Prototyping'],
+      desc: 'Product interfaces, prototypes and design systems that make complex tasks feel clear.',
+      tags: ['Figma', 'UX Research', 'Systems'],
     },
   ]
 
   const process = [
     {
       title: 'Discover',
-      desc: 'We start with a deep listening exercise — your business, users and constraints translated into a sharp project thesis.',
+      desc: 'We clarify goals, users, constraints and success metrics before defining the project scope.',
     },
     {
       title: 'Architect',
-      desc: 'Infrastructure, systems design and technical blueprinting before a single line of code is written.',
+      desc: 'We map the product, data, infrastructure and delivery plan so execution starts with direction.',
     },
     {
       title: 'Build',
-      desc: 'Small, focused teams ship weekly. Quality is enforced by tooling and thoughtful engineering.',
+      desc: 'Focused delivery cycles turn the blueprint into tested, usable software with regular reviews.',
     },
     {
       title: 'Operate',
-      desc: 'Monitoring, reliability, security and long‑term maintainability designed into every release.',
+      desc: 'We support reliability, security and maintainability after launch so the product keeps improving.',
     },
   ]
 
   const tech = [
     'TypeScript',
+    'React',
     'Node.js',
     'FastAPI',
     'Python',
-    'Go',
+    'Java',
     'PostgreSQL',
     'MongoDB',
     'Redis',
@@ -68,481 +70,284 @@ export default function LandingPage() {
   ]
 
   return (
-    <div className="bg-[#f5f1eb] text-[#171717] min-h-screen font-serif">
-      {/* Navbar */}
-      <header className="sticky top-0 z-50 bg-[#f5f1eb]/95 backdrop-blur border-b border-black/10">
-        <div className="max-w-7xl mx-auto px-6 py-5 flex items-center justify-between">
-          <div className="flex items-center gap-3">
-  <img
-    src={logo}
-    alt="Shubrahm Infotech"
-    className="h-12 w-auto"
-  />
+    <div className="min-h-screen bg-[#f7f8fa] text-[#111827]">
+      <header className="sticky top-0 z-50 border-b border-slate-200/80 bg-white/95 backdrop-blur">
+        <div className="mx-auto flex max-w-7xl items-center justify-between gap-6 px-5 py-4 lg:px-8">
+          <a href="#" className="flex items-center gap-3">
+            <img src={logo} alt="Shubrahm Infotech" className="h-11 w-11 rounded object-cover ring-1 ring-slate-200" />
+            <div>
+              <p className="text-lg font-semibold tracking-tight text-slate-950">Shubrahm Infotech</p>
+              <p className="text-xs font-medium uppercase tracking-[0.18em] text-slate-500">Digital solutions</p>
+            </div>
+          </a>
 
-  <div>
-    <h1 className="text-2xl tracking-tight">
-      Shubrahm{' '}
-      <span className="italic text-[#b88b4a]">
-        Infotech
-      </span>
-    </h1>
-  </div>
-</div>
-
-          <nav className="hidden md:flex gap-10 text-sm font-sans text-black/70">
-            <a href="#services" className="hover:text-black transition">Services</a>
-            <a href="#about" className="hover:text-black transition">About</a>
-            <a href="#process" className="hover:text-black transition">Process</a>
-            <a href="#stack" className="hover:text-black transition">Stack</a>
-            <a href="#contact" className="hover:text-black transition">Contact</a>
+          <nav className="hidden items-center gap-8 text-sm font-medium text-slate-600 md:flex">
+            <a href="#services" className="transition hover:text-slate-950">Services</a>
+            <a href="#about" className="transition hover:text-slate-950">About</a>
+            <a href="#process" className="transition hover:text-slate-950">Process</a>
+            <a href="#stack" className="transition hover:text-slate-950">Stack</a>
+            <a href="#contact" className="transition hover:text-slate-950">Contact</a>
           </nav>
 
           <a
             href="#contact"
-            className="bg-[#111827] text-white px-6 py-3 text-sm font-sans rounded-sm hover:opacity-90 transition"
+            className="rounded-md bg-[#0f172a] px-5 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-[#1e293b]"
           >
-            Let’s Talk →
+            Let's Talk
           </a>
         </div>
       </header>
 
-      {/* Hero */}
-      <section className="max-w-7xl mx-auto px-6 py-24 grid lg:grid-cols-2 gap-20 items-center">
-        <div>
-          <div className="flex items-center gap-4 mb-8 text-xs uppercase tracking-[0.3em] font-sans text-black/60">
-            <div className="w-12 h-px bg-black/40"></div>
-            EST. 2014 — A DIGITAL ENGINEERING STUDIO
-          </div>
-
-          <h2 className="text-6xl md:text-8xl leading-none tracking-tight mb-10">
-            Software, crafted
-            <br />
-            with the patience of
-            <span className="italic text-[#b88b4a]"> an architect.</span>
-          </h2>
-
-          <p className="text-xl text-black/65 leading-relaxed max-w-2xl font-sans mb-12">
-            Shubrahm Infotech partners with founders and enterprises to design,
-            build and operate web platforms, mobile products, cloud
-            infrastructure and bespoke software engineered to outlast trends.
-          </p>
-
-          <div className="flex flex-wrap items-center gap-6">
-            <a
-              href="#contact"
-              className="bg-[#111827] text-white px-8 py-5 text-sm font-sans hover:opacity-90 transition"
-            >
-              Start a Project ↗
-            </a>
-
-            <a
-              href="#services"
-              className="font-sans text-black/70 hover:text-black"
-            >
-              Explore Our Services
-            </a>
-          </div>
-        </div>
-
-        <div className="relative">
-          <img
-            src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?q=80&w=1600&auto=format&fit=crop"
-            alt="Office"
-            className="w-full h-[650px] object-cover"
-          />
-
-          <div className="absolute bottom-6 left-6 bg-black text-white text-xs tracking-[0.3em] px-5 py-3 font-sans uppercase">
-            Office / Kolkata
-          </div>
-        </div>
-      </section>
-
-      {/* Stats */}
-      <section className="max-w-5xl mx-auto px-6 py-12 border-t border-black/10">
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-10">
-          {[
-            ['10+', 'Years engineering'],
-            ['120+', 'Products shipped'],
-            ['38', 'Clients worldwide'],
-            ['99.98%', 'Avg. uptime delivered'],
-          ].map(([num, label]) => (
-            <div key={num}>
-              <h3 className="text-5xl mb-2">{num}</h3>
-              <p className="font-sans text-black/60 text-sm">{label}</p>
-            </div>
-          ))}
-        </div>
-      </section>
-
-      {/* Services */}
-      <section id="services" className="max-w-7xl mx-auto px-6 py-28">
-        <div className="grid lg:grid-cols-2 gap-20 mb-16">
-          <div>
-            <p className="text-xs uppercase tracking-[0.3em] font-sans text-black/50 mb-5">
-              02 — Services
-            </p>
-
-            <h2 className="text-5xl md:text-6xl leading-tight">
-              Six disciplines,
-              <br />
-              one studio,
-              <span className="italic text-[#b88b4a]"> one craftsman’s standard.</span>
-            </h2>
-          </div>
-
-          <div className="flex items-end">
-            <p className="font-sans text-black/65 text-lg leading-relaxed">
-              We work as an embedded extension of your team — bringing
-              engineering rigour, thoughtful design and cloud-native experience
-              to every engagement.
-            </p>
-          </div>
-        </div>
-
-        <div className="grid md:grid-cols-2 gap-0 border border-black/10">
-          {services.map((service, index) => (
-            <div
-              key={service.title}
-              className="p-10 border-b border-r border-black/10 min-h-[300px] hover:bg-white/40 transition"
-            >
-              <p className="font-sans text-xs tracking-[0.3em] text-black/40 mb-8">
-                0{index + 1}
+      <main>
+        <section className="border-b border-slate-200 bg-white">
+          <div className="mx-auto grid max-w-7xl items-center gap-12 px-5 py-16 lg:grid-cols-[1fr_0.9fr] lg:px-8 lg:py-24">
+            <div>
+              <p className="mb-5 text-sm font-semibold uppercase tracking-[0.2em] text-[#b07a2a]">
+                Software development company
               </p>
 
-              <h3 className="text-4xl mb-6">{service.title}</h3>
+              <h1 className="max-w-4xl text-4xl font-semibold tracking-tight text-slate-950 sm:text-5xl lg:text-6xl">
+                Build reliable web, mobile and cloud software for your business.
+              </h1>
 
-              <p className="font-sans text-black/65 leading-relaxed mb-8">
-                {service.desc}
+              <p className="mt-7 max-w-2xl text-lg leading-8 text-slate-600">
+                Shubrahm Infotech helps startups and growing businesses design, develop and maintain secure digital products with practical engineering and clear communication.
               </p>
 
-              <div className="flex flex-wrap gap-3">
-                {service.tags.map((tag) => (
-                  <span
-                    key={tag}
-                    className="border border-black/10 px-3 py-1 text-[11px] uppercase tracking-[0.2em] font-sans"
-                  >
-                    {tag}
-                  </span>
+              <div className="mt-9 flex flex-col gap-4 sm:flex-row">
+                <a
+                  href="#contact"
+                  className="rounded-md bg-[#0f172a] px-6 py-3.5 text-center text-sm font-semibold text-white shadow-sm transition hover:bg-[#1e293b]"
+                >
+                  Start a Project
+                </a>
+
+                <a
+                  href="#services"
+                  className="rounded-md border border-slate-300 bg-white px-6 py-3.5 text-center text-sm font-semibold text-slate-800 transition hover:border-slate-400 hover:bg-slate-50"
+                >
+                  View Services
+                </a>
+              </div>
+
+              <div className="mt-12 grid max-w-2xl grid-cols-3 gap-4 border-t border-slate-200 pt-8">
+                {[
+                  ['10+', 'Years'],
+                  ['120+', 'Projects'],
+                  ['99.98%', 'Uptime focus'],
+                ].map(([num, label]) => (
+                  <div key={num}>
+                    <p className="text-2xl font-semibold tracking-tight text-slate-950">{num}</p>
+                    <p className="mt-1 text-sm font-medium text-slate-500">{label}</p>
+                  </div>
                 ))}
               </div>
             </div>
-          ))}
-        </div>
-      </section>
 
-      {/* About */}
-      <section id="about" className="max-w-7xl mx-auto px-6 py-28 grid lg:grid-cols-2 gap-20 items-center">
-        <div>
-          <img
-            src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=1600&auto=format&fit=crop"
-            alt="Team"
-            className="w-full h-[650px] object-cover"
-          />
-        </div>
+            <div className="relative lg:pl-6">
+              <div className="absolute -left-2 top-10 hidden h-28 w-28 rounded-full bg-[#d8a75d]/20 blur-3xl lg:block" />
+              <div className="relative aspect-[4/3] overflow-hidden rounded-xl border border-slate-200 bg-slate-100 shadow-2xl shadow-slate-200/80">
+                <img
+                  src="https://images.unsplash.com/photo-1551434678-e076c223a692?q=80&w=1600&auto=format&fit=crop"
+                  alt="Software team reviewing a digital product"
+                  className="h-full w-full object-cover"
+                />
+                <div className="absolute inset-0 rounded-xl bg-gradient-to-tr from-slate-950/35 via-transparent to-white/10" />
+              </div>
 
-        <div>
-          <p className="text-xs uppercase tracking-[0.3em] font-sans text-black/50 mb-5">
-            03 — About
-          </p>
+              <div className="absolute bottom-5 left-5 right-5 rounded-lg border border-white/25 bg-white/95 p-5 shadow-xl backdrop-blur">
+                <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+                  <div>
+                    <p className="text-sm font-semibold text-slate-950">Product engineering team</p>
+                    <p className="mt-1 text-sm text-slate-600">Web, cloud and app development built to scale.</p>
+                  </div>
 
-          <h2 className="text-5xl md:text-6xl leading-tight mb-10">
-            A small, senior studio.
-            <span className="italic text-[#b88b4a]"> Deliberate by design.</span>
-          </h2>
+                  <div className="grid grid-cols-2 gap-3 text-sm">
+                    <div className="rounded-md bg-slate-100 px-3 py-2">
+                      <p className="font-semibold text-slate-950">24/7</p>
+                      <p className="text-xs text-slate-500">Cloud ready</p>
+                    </div>
+                    <div className="rounded-md bg-slate-100 px-3 py-2">
+                      <p className="font-semibold text-slate-950">Agile</p>
+                      <p className="text-xs text-slate-500">Delivery</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
 
-          <div className="grid md:grid-cols-2 gap-10 font-sans text-black/65 leading-relaxed text-lg mb-16">
-            <p>
-              Shubrahm Infotech is a senior-only software studio. No second-hand
-              thinking, no inflated teams. Every engagement is staffed with
-              engineers and designers who have shipped products used by
-              millions.
-            </p>
-
-            <p>
-              We work in long arcs, not sprints-for-the-sake-of-sprints. The
-              output is software that is calm to operate, easy to change and
-              quietly excellent in the details.
+        <section id="services" className="mx-auto max-w-7xl px-5 py-20 lg:px-8">
+          <div className="mb-12 max-w-3xl">
+            <p className="section-label">Services</p>
+            <h2 className="section-title">Technology services for modern businesses.</h2>
+            <p className="section-copy">
+              From first product launch to enterprise modernization, we bring the engineering, design and cloud experience needed to move with confidence.
             </p>
           </div>
 
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-10 border-t border-black/10 pt-10">
-            {[
-              ['A+', 'Engineering pedigree'],
-              ['7', 'Time zones served'],
-              ['94%', 'Client retention'],
-              ['0', 'Outsourced work'],
-            ].map(([num, label]) => (
-              <div key={num}>
-                <h3 className="text-4xl mb-2">{num}</h3>
-                <p className="font-sans text-sm text-black/60">{label}</p>
-              </div>
+          <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+            {services.map((service) => (
+              <article key={service.title} className="rounded-lg border border-slate-200 bg-white p-7 shadow-sm transition hover:-translate-y-1 hover:shadow-md">
+                <h3 className="text-xl font-semibold tracking-tight text-slate-950">{service.title}</h3>
+                <p className="mt-4 min-h-24 leading-7 text-slate-600">{service.desc}</p>
+                <div className="mt-6 flex flex-wrap gap-2">
+                  {service.tags.map((tag) => (
+                    <span key={tag} className="rounded-full bg-slate-100 px-3 py-1 text-xs font-semibold text-slate-600">
+                      {tag}
+                    </span>
+                  ))}
+                </div>
+              </article>
             ))}
           </div>
-        </div>
-      </section>
+        </section>
 
-      {/* Process */}
-      <section id="process" className="max-w-7xl mx-auto px-6 py-28">
-        <p className="text-xs uppercase tracking-[0.3em] font-sans text-black/50 mb-5">
-          04 — Process
-        </p>
+        <section id="about" className="border-y border-slate-200 bg-white">
+          <div className="mx-auto grid max-w-7xl gap-12 px-5 py-20 lg:grid-cols-[0.9fr_1fr] lg:px-8">
+            <div className="overflow-hidden rounded-lg border border-slate-200 bg-slate-100">
+              <img
+                src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=1600&auto=format&fit=crop"
+                alt="Development team collaborating"
+                className="h-full min-h-[360px] w-full object-cover"
+              />
+            </div>
 
-        <h2 className="text-5xl md:text-6xl leading-tight mb-16">
-          How we work.
-          <br />
-          <span className="italic text-[#b88b4a]">
-            Quietly, in four movements.
-          </span>
-        </h2>
-
-        <div className="grid md:grid-cols-4 border border-black/10">
-          {process.map((item, index) => (
-            <div
-              key={item.title}
-              className="p-10 border-r border-black/10 min-h-[300px]"
-            >
-              <p className="font-sans text-xs tracking-[0.3em] text-black/40 mb-10">
-                0{index + 1}
+            <div className="self-center">
+              <p className="section-label">About</p>
+              <h2 className="section-title">A focused team for dependable digital delivery.</h2>
+              <p className="section-copy">
+                We work closely with clients to turn business requirements into stable products. Our approach keeps communication direct, priorities clear and technical choices grounded in long-term value.
               </p>
 
-              <h3 className="text-3xl mb-6">{item.title}</h3>
+              <div className="mt-10 grid gap-4 sm:grid-cols-2">
+                {[
+                  ['Practical architecture', 'Systems planned for scale, security and maintainability.'],
+                  ['Transparent delivery', 'Regular progress reviews with clear next steps.'],
+                  ['Long-term support', 'Reliable maintenance after launch, not just handoff.'],
+                  ['Product thinking', 'Design and engineering decisions tied to business outcomes.'],
+                ].map(([title, copy]) => (
+                  <div key={title} className="rounded-lg border border-slate-200 bg-slate-50 p-5">
+                    <h3 className="font-semibold text-slate-950">{title}</h3>
+                    <p className="mt-2 text-sm leading-6 text-slate-600">{copy}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+        </section>
 
-              <p className="font-sans text-black/65 leading-relaxed">
-                {item.desc}
+        <section id="process" className="mx-auto max-w-7xl px-5 py-20 lg:px-8">
+          <div className="mb-12 max-w-3xl">
+            <p className="section-label">Process</p>
+            <h2 className="section-title">A clear path from idea to launch.</h2>
+          </div>
+
+          <div className="grid gap-5 md:grid-cols-4">
+            {process.map((item, index) => (
+              <article key={item.title} className="rounded-lg border border-slate-200 bg-white p-6 shadow-sm">
+                <p className="mb-6 text-sm font-semibold text-[#b07a2a]">0{index + 1}</p>
+                <h3 className="text-lg font-semibold text-slate-950">{item.title}</h3>
+                <p className="mt-3 text-sm leading-6 text-slate-600">{item.desc}</p>
+              </article>
+            ))}
+          </div>
+        </section>
+
+        <section id="stack" className="bg-[#0f172a] py-20 text-white">
+          <div className="mx-auto max-w-7xl px-5 lg:px-8">
+            <div className="mb-10 max-w-3xl">
+              <p className="section-label text-[#d8a75d]">Stack</p>
+              <h2 className="text-3xl font-semibold tracking-tight sm:text-4xl">Modern tools, proven foundations.</h2>
+              <p className="mt-5 text-lg leading-8 text-slate-300">
+                We choose technology based on reliability, ecosystem strength and the needs of your team.
               </p>
             </div>
-          ))}
-        </div>
-      </section>
 
-      {/* Stack */}
-      <section id="stack" className="bg-[#10151d] text-white py-28 overflow-hidden">
-        <div className="max-w-7xl mx-auto px-6">
-          <p className="text-xs uppercase tracking-[0.3em] font-sans text-white/50 mb-5">
-            05 — Stack
-          </p>
-
-          <h2 className="text-5xl md:text-6xl leading-tight mb-20">
-            Tools we trust.
-            <br />
-            <span className="italic text-[#b88b4a]">
-              Chosen for longevity, not novelty.
-            </span>
-          </h2>
-
-          <div className="flex flex-wrap gap-x-10 gap-y-8 text-5xl md:text-6xl text-white/90 mb-16">
-            {tech.map((item) => (
-              <span key={item}>{item}</span>
-            ))}
+            <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
+              {tech.map((item) => (
+                <div key={item} className="rounded-md border border-white/10 bg-white/5 px-4 py-3 text-sm font-semibold text-slate-100">
+                  {item}
+                </div>
+              ))}
+            </div>
           </div>
+        </section>
 
-          <p className="font-sans text-white/60 max-w-2xl text-lg leading-relaxed">
-            We are tool-agnostic but standards-rigorous. The right stack is the
-            one your team can confidently evolve five years from today.
-          </p>
-        </div>
-      </section>
+        <section id="contact" className="bg-white">
+          <div className="mx-auto grid max-w-7xl gap-12 px-5 py-20 lg:grid-cols-[0.85fr_1fr] lg:px-8">
+            <div>
+              <p className="section-label">Contact</p>
+              <h2 className="section-title">Let's discuss your next project.</h2>
+              <p className="section-copy">
+                Share what you want to build, improve or migrate. We will respond with a practical view of scope, timeline and the best way forward.
+              </p>
 
-      {/* Contact */}
-      <section id="contact" className="bg-[#10151d] text-white py-28 border-t border-white/10">
-        <div className="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-24">
-          <div>
-            <p className="text-xs uppercase tracking-[0.3em] font-sans text-white/50 mb-5">
-              07 — Contact
-            </p>
-
-            <h2 className="text-5xl md:text-6xl leading-tight mb-10">
-              Start a quiet
-              <br />
-              <span className="italic text-[#b88b4a]">conversation.</span>
-            </h2>
-
-            <p className="font-sans text-white/65 text-lg leading-relaxed mb-14 max-w-xl">
-              Tell us about the problem, the team and the timeline. We’ll come
-              back with a short, honest read on whether we’re the right studio
-              for the work.
-            </p>
-
-            <div className="space-y-8 font-sans">
-              <div>
-                <p className="text-xs uppercase tracking-[0.3em] text-white/40 mb-2">
-                  Email
-                </p>
-                <a
-                  href="mailto:hrm@shubrahminfotech.in"
-                  className="text-lg hover:text-[#b88b4a]"
-                >
+              <div className="mt-10 space-y-5 text-slate-700">
+                <a href="mailto:hrm@shubrahminfotech.in" className="block font-semibold hover:text-[#b07a2a]">
                   hrm@shubrahminfotech.in
                 </a>
-              </div>
-
-              <div>
-                <p className="text-xs uppercase tracking-[0.3em] text-white/40 mb-2">
-                  Phone
-                </p>
-                <a
-                  href="tel:+917004512038"
-                  className="text-lg hover:text-[#b88b4a]"
-                >
-                  +91 70045 12038
-                </a>
-              </div>
-
-              <div>
-                <p className="text-xs uppercase tracking-[0.3em] text-white/40 mb-2">
-                  Office
-                </p>
-                <p className="text-lg">Newtown, Kolkata — India</p>
+                <p className="font-semibold">Newtown, Kolkata, India</p>
               </div>
             </div>
-          </div>
 
-          <div>
-            <form
-              action="https://formspree.io/f/your-form-id"
-              method="POST"
-              className="space-y-10"
-            >
-              <div className="grid md:grid-cols-2 gap-10">
-                <div>
-                  <label className="block text-xs uppercase tracking-[0.3em] text-white/40 mb-4 font-sans">
-                    01 — Your name
-                  </label>
-                  <input
-                    type="text"
-                    name="name"
-                    placeholder="Jane Doe"
-                    className="w-full bg-transparent border-b border-white/20 pb-4 outline-none font-sans"
-                  />
-                </div>
+            <form action="https://formspree.io/f/your-form-id" method="POST" className="rounded-lg border border-slate-200 bg-slate-50 p-6 shadow-sm lg:p-8">
+              <div className="grid gap-5 md:grid-cols-2">
+                <Field label="Your name" name="name" placeholder="Jane Doe" />
+                <Field label="Email" name="email" type="email" placeholder="jane@company.com" />
+                <Field label="Company" name="company" placeholder="Optional" />
 
-                <div>
-                  <label className="block text-xs uppercase tracking-[0.3em] text-white/40 mb-4 font-sans">
-                    02 — Email
-                  </label>
-                  <input
-                    type="email"
-                    name="email"
-                    placeholder="jane@company.com"
-                    className="w-full bg-transparent border-b border-white/20 pb-4 outline-none font-sans"
-                  />
-                </div>
-              </div>
-
-              <div className="grid md:grid-cols-2 gap-10">
-                <div>
-                  <label className="block text-xs uppercase tracking-[0.3em] text-white/40 mb-4 font-sans">
-                    03 — Company
-                  </label>
-                  <input
-                    type="text"
-                    name="company"
-                    placeholder="Optional"
-                    className="w-full bg-transparent border-b border-white/20 pb-4 outline-none font-sans"
-                  />
-                </div>
-
-                <div>
-                  <label className="block text-xs uppercase tracking-[0.3em] text-white/40 mb-4 font-sans">
-                    04 — Service
-                  </label>
-                  <select
-                    name="service"
-                    className="w-full bg-transparent border-b border-white/20 pb-4 outline-none font-sans"
-                  >
-                    <option className="text-black">Web Development</option>
-                    <option className="text-black">Custom Software</option>
-                    <option className="text-black">Cloud Services</option>
-                    <option className="text-black">Mobile Apps</option>
-                    <option className="text-black">DevOps & Consulting</option>
-                    <option className="text-black">UI / UX Design</option>
+                <label className="block">
+                  <span className="form-label">Service</span>
+                  <select name="service" className="form-input">
+                    <option>Web Development</option>
+                    <option>Custom Software</option>
+                    <option>Cloud Services</option>
+                    <option>Mobile Apps</option>
+                    <option>DevOps & Consulting</option>
+                    <option>UI / UX Design</option>
                   </select>
-                </div>
-              </div>
-
-              <div>
-                <label className="block text-xs uppercase tracking-[0.3em] text-white/40 mb-4 font-sans">
-                  05 — A short brief
                 </label>
+              </div>
+
+              <label className="mt-5 block">
+                <span className="form-label">Project brief</span>
                 <textarea
-                  rows="6"
+                  rows="5"
                   name="brief"
-                  placeholder="Tell us about the problem you're solving and the timeline you have in mind."
-                  className="w-full bg-transparent border-b border-white/20 pb-4 outline-none font-sans resize-none"
-                ></textarea>
-              </div>
+                  placeholder="Tell us about the problem, timeline and goals."
+                  className="form-input resize-none"
+                />
+              </label>
 
-              <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-10 pt-4">
-                <p className="font-sans text-sm text-white/50 max-w-md">
-                  We respond personally within one business day. No marketing
-                  sequences, no chatbots.
-                </p>
-
-                <button
-                  type="submit"
-                  className="bg-white text-black px-10 py-4 font-sans hover:opacity-90 transition"
-                >
-                  Send Brief ↗
-                </button>
-              </div>
+              <button type="submit" className="mt-6 rounded-md bg-[#0f172a] px-6 py-3.5 text-sm font-semibold text-white transition hover:bg-[#1e293b]">
+                Send Brief
+              </button>
             </form>
           </div>
-        </div>
-      </section>
+        </section>
+      </main>
 
-      {/* Footer */}
-      <footer className="bg-[#10151d] text-white border-t border-white/10 py-12">
-        <div className="max-w-7xl mx-auto px-6 grid md:grid-cols-3 gap-12">
-          <div>
-            <h3 className="text-3xl mb-6">
-              Shubrahm <span className="italic text-[#b88b4a]">Infotech</span>
-            </h3>
-
-            <p className="font-sans text-white/60 leading-relaxed max-w-md">
-              A senior software studio building web, mobile, cloud and bespoke
-              software for founders and enterprises that care about the work.
-            </p>
-          </div>
-
-          <div>
-            <h4 className="font-sans uppercase tracking-[0.3em] text-xs text-white/40 mb-5">
-              Studio
-            </h4>
-
-            <div className="space-y-3 font-sans text-white/70">
-              <a href="#about" className="block hover:text-white">About</a>
-              <a href="#process" className="block hover:text-white">Process</a>
-              <a href="#stack" className="block hover:text-white">Stack</a>
-              <a href="#contact" className="block hover:text-white">Contact</a>
-            </div>
-          </div>
-
-          <div>
-            <h4 className="font-sans uppercase tracking-[0.3em] text-xs text-white/40 mb-5">
-              Services
-            </h4>
-
-            <div className="space-y-3 font-sans text-white/70">
-              <p>Web Development</p>
-              <p>Custom Software</p>
-              <p>Cloud Services</p>
-              <p>Mobile Apps</p>
-              <p>DevOps & Consulting</p>
-              <p>UI / UX Design</p>
-            </div>
-          </div>
-        </div>
-
-        <div className="max-w-7xl mx-auto px-6 pt-12 mt-12 border-t border-white/10 flex flex-col md:flex-row items-center justify-between gap-5 font-sans text-sm text-white/40">
+      <footer className="border-t border-slate-200 bg-[#0f172a] py-10 text-white">
+        <div className="mx-auto flex max-w-7xl flex-col gap-6 px-5 text-sm text-slate-300 md:flex-row md:items-center md:justify-between lg:px-8">
           <p>© 2026 Shubrahm Infotech. All rights reserved.</p>
-
           <div className="flex gap-6">
-            <a href="#" className="hover:text-white">LinkedIn</a>
-            <a href="#" className="hover:text-white">GitHub</a>
-            <a href="#" className="hover:text-white">Privacy</a>
+            <a href="#services" className="hover:text-white">Services</a>
+            <a href="#about" className="hover:text-white">About</a>
+            <a href="#contact" className="hover:text-white">Contact</a>
           </div>
         </div>
       </footer>
     </div>
+  )
+}
+
+function Field({ label, name, type = 'text', placeholder }) {
+  return (
+    <label className="block">
+      <span className="form-label">{label}</span>
+      <input type={type} name={name} placeholder={placeholder} className="form-input" />
+    </label>
   )
 }
